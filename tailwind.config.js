@@ -22,7 +22,7 @@ module.exports = {
         mail: "url('assets/images/mail.png')",
         github: "url('assets/images/github.png')",
         backtotop: "url('assets/images/backtotop.svg')",
-        masterlogo: "url('assets/images/masterlogo.png')",
+        masterlogo: "url('assets/images/masterlogo2.png')",
         mainbackground: "url('assets/images/background.png')",
         background2: "url('assets/images/background2.jpg')",
         background3: "url('assets/images/background3.jpg')",

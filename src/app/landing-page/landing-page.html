@@ -1,210 +1,197 @@
 <div class="w-full overflow-auto">
+
     <!-- Main Block -->
-    <div class="flex flex-col items-center aling justify-between w-full h-screen bg-mainbackground bg-no-repeat">
-        <div class="flex flex-row justify-around items-center w-[80%] h-[10%] transition-all duration-500"
+    <div class="flex flex-col items-center justify-between w-full min-h-screen bg-mainbackground bg-no-repeat bg-cover">
+
+        <!-- NAV BAR -->
+        <div class="flex flex-row justify-between items-center w-[90%] h-[10%] py-2 transition-all duration-500"
             [class.sticky]="isSticky">
-            <div class="flex justify-start items-center px-1 w-[40%] h-[90%] ">
-                <div
-                    class="flex justify-center items-center w-10 h-10 rounded-full bg-masterlogo bg-contain bg-no-repeat">
-                </div>
-                <!-- <p class="text-4xl font-bold font-serif">S</p> -->
+
+            <!-- Left Logo -->
+            <div class="flex justify-start items-center w-1/3 sm:w-[40%]">
+                <div class="w-10 h-10 rounded-full bg-masterlogo bg-contain bg-no-repeat"></div>
             </div>
-            <div class=" flex flex-row justify-end items-center w-[59%] h-[90%] ">
+
+            <!-- Nav Buttons -->
+            <div class="hidden sm:flex flex-row justify-end items-center w-[60%] space-x-2">
                 <button (click)="scrollToSection('about')"
-                    class="text-xs h-9  hover:bg-white hover:text-black text-white font-semibold py-2 px-4 m-1 rounded-full transition duration-300">
+                    class="text-xs hover:bg-white hover:text-black text-white font-semibold py-2 px-4 rounded-full transition duration-300">
                     About
                 </button>
                 <button (click)="scrollToSection('skills')"
-                    class="text-xs h-9   hover:bg-white hover:text-black text-white font-semibold py-2 px-4 m-1 rounded-full transition duration-300">
+                    class="text-xs hover:bg-white hover:text-black text-white font-semibold py-2 px-4 rounded-full transition duration-300">
                     Skills
                 </button>
                 <button (click)="scrollToSection('portfolio')"
-                    class="text-xs h-9   hover:bg-white hover:text-black text-white font-semibold py-2 px-4 m-1 rounded-full transition duration-300">
+                    class="text-xs hover:bg-white hover:text-black text-white font-semibold py-2 px-4 rounded-full transition duration-300">
                     Portfolio
                 </button>
                 <button (click)="scrollToSection('contactme')"
-                    class="text-xs h-9  bg-white hover:bg-blue-700 hover:text-white text-black font-semibold py-2 px-4 m-1 rounded-full transition duration-300">
+                    class="text-xs bg-white hover:bg-blue-700 hover:text-white text-black font-semibold py-2 px-4 rounded-full transition duration-300">
                     CONTACT ME
                 </button>
             </div>
         </div>
 
-        <div class="flex flex-row justify-between items-center w-[80%] h-[87%] px-1">
-            <div class="flex justify-center items-center w-[47%] h-[99%] ">
-                <div class="flex flex-col justify-around items-center w-[100%] h-[50%] ">
-                    <div class="w-[99%] h-[15%] ">
-                        <span class="flex flex-col justify-center text-left w-full h-full  font-semibold text-2xl">
-                            Hi, I
-                            am
-                        </span>
+        <!-- HERO SECTION -->
+        <div class="flex flex-col md:flex-row justify-between items-center w-[90%] h-auto py-10">
+
+            <!-- Left Text -->
+            <div class="flex justify-center items-center w-full md:w-1/2 h-full">
+                <div class="flex flex-col justify-around w-full space-y-4">
+
+                    <span class="font-semibold text-2xl">Hi, I am</span>
+
+                    <div>
+                        <span class="font-floralis text-5xl md:text-6xl">Sabari Krishnan</span>
+                        <p class="text-sm font-semibold text-gray-800">Fullstack Developer</p>
                     </div>
-                    <div class="flex flex-col justify-center w-[99%] h-[55%] ">
-                        <span class="font-floralis text-left w-full text-6xl ">
-                            Sabari Krishnan
-                        </span>
-                        <span class="text-left w-full font-semibold text-gray-800 text-sm py-1">
-                            Fullstack Developer
-                        </span>
-                    </div>
-                    <div class="flex flex-row justify-start items-center gap-1 w-[99%] h-[20%] ">
-                        <div class="flex justify-center items-center w-10 h-10 rounded-full bg-linkedin bg-contain">
+
+                    <!-- Social Links -->
+                    <div class="flex flex-row space-x-2">
+                        <div class="w-10 h-10 rounded-full bg-linkedin bg-contain">
                             <a href="https://www.linkedin.com/in/sabari-krishnan-s" target="_blank"
-                                rel="noopener noreferrer" class="flex items-center justify-center w-10 h-10">
-                            </a>
+                                rel="noopener noreferrer" class="w-full h-full block"></a>
                         </div>
-                        <div
-                            class="flex justify-center items-center w-10 h-10 rounded-full bg-green-400 text-black text-xs bg-github bg-contain shadow">
+                        <div class="w-10 h-10 rounded-full bg-github bg-contain shadow">
                             <a href="https://www.github.com/Sabari00-dev" target="_blank" rel="noopener noreferrer"
-                                class="flex items-center justify-center w-10 h-10">
-                            </a>
+                                class="w-full h-full block"></a>
                         </div>
                     </div>
                 </div>
             </div>
-            <div class=" w-[52%] h-[99%] bg-man bg-no-repeat bg-origin-border">
-            </div>
+
+            <!-- Right Image -->
+            <div class="w-full md:w-1/2 h-96 md:h-[500px] bg-man bg-no-repeat bg-center bg-contain mt-6 md:mt-0"></div>
         </div>
     </div>
-    <!-- Read ME -->
-    <div class="flex flex-col items-center justify-center w-full h-52 bg-gray-950 ">
-        <div class="flex flex-col justify-around w-[95%] h-[90%] ">
-            <span class="text-white text-2xl font-bold">OBJECTIVE</span>
-            <span class="w-[70%] text-white text-sm font-thin ">
+
+    <!-- OBJECTIVE -->
+    <div class="flex flex-col items-center justify-center w-full h-auto py-10 bg-gray-950 text-white">
+        <div class="w-[90%] space-y-3">
+            <span class="text-2xl font-bold">OBJECTIVE</span>
+            <p class="text-sm w-full md:w-[70%] font-thin">
                 To obtain a Full Stack Developer position where I can leverage
                 my 3 years of experience in developing scalable web applications
                 using Angular, Java (Spring Boot), and MySQL. I aim to contribute
                 to a dynamic team by building efficient, user-friendly solutions
                 while continuously learning and adopting new
                 technologies to enhance application performance and business value.
-            </span>
-            <span class="flex flex-row gap-3 items-center w-[70%] text-white text-lg hover:cursor-pointer
-            ">
-                | <p class="text-white text-xs"> READ MORE </p> |
+            </p>
+            <span class="flex flex-row gap-3 items-center w-full md:w-[70%] text-lg hover:cursor-pointer">
+                | <p class="text-xs">READ MORE</p> |
             </span>
         </div>
     </div>
-    <div class="w-full bg-background6 bg-no-repeat bg-cover">
-        <!-- About -->
-        <div id="about" class="flex flex-row items-center justify-between w-full h-[500px]">
-            <div class="flex items-center justify-center w-[40%] h-[90%] bg-selfconfidence bg-no-repeat "></div>
-            <div class="flex flex-col justify-around items-center w-[55%] h-[90%] ">
-                <div class="flex flex-row gap-2 items-center justify-start w-[99%] h-[15%]  text-2xl font-bold px-2">
-                    <span>About</span>
-                    <span class="text-blue-700">Me</span>
-                </div>
-                <div class="flex flex-col gap-3 justify-start w-[99%] h-[60%]  py-2 px-2 font-extralight text-sm ">
-                    <p class="w-[80%]">I’m a passionate Full Stack Developer with 3 years of hands-on
-                        experience
-                        in building
-                        dynamic web
-                        applications using Angular, Spring Boot, and MySQL. I love turning complex ideas into elegant,
-                        user-friendly digital solutions.</p>
-                    <p class="w-[90%]">My expertise includes front-end development with Angular 9–14,
-                        back-end
-                        API design
-                        using Java &
-                        Spring Boot, and database management with MySQL.
-                        I also work with tools like Maven, AWS (EC2, S3), and JUnit/Mockito for testing.</p>
-                </div>
-                <div class="flex flex-col justify-center w-[99%] h-[15%]  px-2">
-                    <button class="w-28 text-sm h-9 bg-blue-700 text-white font-semibold rounded-md hover:bg-black shadow-md transform transition-transform duration-300 
-                            hover:-translate-y-1 hover:shadow-lg" (click)="grabCV()">
-                        Grab My CV </button>
-                </div>
-            </div>
-        </div>
-        <!-- Skills -->
-        <div id="skills" class="flex flex-col items-center justify-around w-full h-[450px] ">
-            <div class="flex flex-row items-center justify-center w-full h-[25%] ">
-                <span
-                    class="flex flex-row items-center justify-center w-40 h-10 text-2xl font-extrabold border-x-2 border-black">SKILLS</span>
-            </div>
-            <div class="flex md:flex-row flex-col items-center justify-around w-full h-[60%] ">
-                <div class="flex flex-col items-center justify-around w-[15%] h-[70%]  ">
-                    <div class="w-[50%] h-[50%] bg-java bg-contain bg-no-repeat bg-center">
-                    </div>
-                    <div class="flex justify-center items-center font-bold text-lg w-[99%] h-[15%] ">
-                        <p>JAVA</p>
-                    </div>
-                </div>
-                <div class="flex flex-col items-center justify-around w-[15%] h-[70%] ">
-                    <div class="w-[50%] h-[50%] bg-angular bg-contain bg-no-repeat bg-center">
-                    </div>
-                    <div class="flex justify-center items-center font-bold text-lg w-[99%] h-[15%] ">
-                        <p>ANGULAR</p>
-                    </div>
+
+    <!-- ABOUT -->
+    <div class="w-full bg-background6 bg-no-repeat bg-cover py-10">
+        <div id="about" class="flex flex-col md:flex-row items-center justify-between w-full h-auto px-4">
+
+            <!-- Image -->
+            <div class="w-full md:w-[40%] h-80 bg-selfconfidence bg-no-repeat bg-center bg-contain"></div>
+
+            <!-- Text -->
+            <div class="flex flex-col w-full md:w-[55%] space-y-4 mt-6 md:mt-0">
+                <div class="flex flex-row gap-2 text-2xl font-bold">
+                    <span>About</span><span class="text-blue-700">Me</span>
                 </div>
 
-                <div class="flex flex-col items-center justify-around w-[15%] h-[70%] ">
-                    <div class="w-[50%] h-[50%] bg-mysql bg-contain bg-no-repeat bg-center">
-                    </div>
-                    <div class="flex justify-center items-center font-bold text-lg w-[99%] h-[15%] ">
-                        <p>MYSQL</p>
-                    </div>
-                </div>
-                <div class="flex flex-col items-center justify-around w-[15%] h-[70%]">
-                    <div class="w-[50%] h-[50%] bg-html bg-contain bg-no-repeat bg-center">
-                    </div>
-                    <div class="flex justify-center items-center font-bold text-lg w-[99%] h-[15%] ">
-                        <p>HTML</p>
-                    </div>
-                </div>
-                <div class="flex flex-col items-center justify-around w-[15%] h-[70%] ">
-                    <div class="w-[50%] h-[50%]  bg-css bg-contain bg-no-repeat bg-center">
-                    </div>
-                    <div class="flex justify-center items-center font-bold text-lg w-[99%] h-[15%] ">
-                        <p>CSS</p>
-                    </div>
-                </div>
+                <p class="text-sm font-light w-full md:w-[90%]">
+                    I’m a passionate Full Stack Developer with 3 years of hands-on
+                    experience
+                    in building
+                    dynamic web
+                    applications using Angular, Spring Boot, and MySQL. I love turning complex ideas into elegant,
+                    user-friendly digital solutions.
+                </p>
+
+                <p class="text-sm font-light w-full md:w-[90%]">
+                    My expertise includes front-end development with Angular 9–14,
+                    back-end
+                    API design
+                    using Java &
+                    Spring Boot, and database management with MySQL.
+                    I also work with tools like Maven, AWS (EC2, S3), and JUnit/Mockito for testing.
+                </p>
+
+                <button class="w-28 text-sm h-9 bg-blue-700 text-white font-semibold rounded-md hover:bg-black shadow-md 
+                    transition-transform duration-300 hover:-translate-y-1" (click)="grabCV()">
+                    Grab My CV
+                </button>
             </div>
         </div>
-        <!-- Contact Me -->
-        <div id="contactme" class="w-full h-[500px] flex flex-col justify-around items-center ">
-            <span
-                class="flex flex-row items-center justify-center w-56 h-10 text-2xl font-extrabold border-x-2 border-black">CONTACT
-                ME</span>
+
+        <!-- SKILLS -->
+        <div id="skills" class="flex flex-col items-center py-10">
+            <span class="text-2xl font-extrabold border-x-2 border-black px-4 mb-6">SKILLS</span>
+
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-6 w-full px-6">
+
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 bg-java bg-contain bg-center"></div>
+                    <p class="font-bold mt-2">JAVA</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 bg-angular bg-contain bg-center"></div>
+                    <p class="font-bold mt-2">ANGULAR</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 bg-mysql bg-contain bg-center"></div>
+                    <p class="font-bold mt-2">MYSQL</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 bg-html bg-contain bg-center"></div>
+                    <p class="font-bold mt-2">HTML</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 bg-css bg-contain bg-center"></div>
+                    <p class="font-bold mt-2">CSS</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- CONTACT ME -->
+        <div id="contactme" class="w-full py-10 flex flex-col justify-center items-center space-y-4">
+            <span class="text-2xl font-extrabold border-x-2 border-black px-4">CONTACT ME</span>
+
             <input type="text" placeholder="Name" [(ngModel)]="contact_name"
-                class="border border-gray-400 rounded-md p-2 w-96 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-transparent" />
+                class="border border-gray-400 rounded-md p-2 w-80 sm:w-96 bg-transparent focus:ring-blue-500" />
+
             <input type="text" placeholder="Mail" [(ngModel)]="contact_mail"
-                class="border border-gray-400 rounded-md p-2 w-96 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-transparent" />
+                class="border border-gray-400 rounded-md p-2 w-80 sm:w-96 bg-transparent focus:ring-blue-500" />
+
             <input type="number" placeholder="Mobile No" [(ngModel)]="contact_mobile_no"
-                class="border border-gray-400 rounded-md p-2 w-96 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-transparent" />
+                class="border border-gray-400 rounded-md p-2 w-80 sm:w-96 bg-transparent focus:ring-blue-500" />
+
             <textarea placeholder="Your Message" [(ngModel)]="contact_message"
-                class="border border-gray-400 rounded-md p-2 w-96 h-44 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-transparent"></textarea>
-            <button class="w-28 text-sm h-9 bg-blue-700 text-white font-semibold rounded-md hover:bg-black shadow-md transform transition-transform duration-300 
-                            hover:-translate-y-1 hover:shadow-lg" (click)="submit()">
-                SUBMIT </button>
+                class="border border-gray-400 rounded-md p-2 w-80 sm:w-96 h-40 bg-transparent focus:ring-blue-500"></textarea>
 
+            <button class="w-28 text-sm h-9 bg-blue-700 text-white font-semibold rounded-md hover:bg-black shadow-md 
+                transition-transform duration-300 hover:-translate-y-1" (click)="submit()">
+                SUBMIT
+            </button>
         </div>
     </div>
-    <div class="flex flex-col items-center justify-center gap-3 w-full h-52 bg-black ">
-        <span class="w-7 h-7 bg-backtotop bg-contain hover:cursor-pointer" (click)="scrollToTop()"></span>
-        <span class="text-white text-xl font-bold">BACK TO TOP</span>
-        <div class="flex flex-row justify-center items-center w-[40%] h-[30%] ">
-            <div class="w-10 h-10 bg-linkedin bg-contain hover:cursor-pointer">
-                <a href="https://www.linkedin.com/in/sabari-krishnan-s" target="_blank" rel="noopener noreferrer"
-                    class="flex items-center justify-center w-10 h-10">
-                </a>
-            </div>
-            <div class="w-10 h-10 bg-instagram bg-contain hover:cursor-pointer">
-                <a href="https://www.instagram.com/shabari00/" target="_blank" rel="noopener noreferrer"
-                    class="flex items-center justify-center w-10 h-10">
-                </a>
-            </div>
-            <div class="w-10 h-10 bg-twitter bg-contain hover:cursor-pointer">
-                <a href="https://www.x.com/SSabari41032/" target="_blank" rel="noopener noreferrer"
-                    class="flex items-center justify-center w-10 h-10">
-                </a>
-            </div>
-            <div class="w-10 h-10 bg-mail bg-contain hover:cursor-pointer">
-                <a href="mailto:sabarikrishnan0106@gmail.com" target="_blank" rel="noopener noreferrer"
-                    class="flex items-center justify-center w-10 h-10">
-                </a>
-            </div>
+
+    <!-- FOOTER -->
+    <div class="flex flex-col items-center gap-3 w-full py-10 bg-black text-white">
+        <span class="w-8 h-8 bg-backtotop bg-contain hover:cursor-pointer" (click)="scrollToTop()"></span>
+        <span class="text-xl font-bold">BACK TO TOP</span>
+
+        <div class="flex flex-row justify-center items-center space-x-4">
+            <div class="w-10 h-10 bg-linkedin bg-contain"></div>
+            <div class="w-10 h-10 bg-instagram bg-contain"></div>
+            <div class="w-10 h-10 bg-twitter bg-contain"></div>
+            <div class="w-10 h-10 bg-mail bg-contain"></div>
         </div>
-        <!-- LinkedIn Icon Button -->
 
-
-        <p class="text-white text-xs"> @2025 CopyRights Block </p>
+        <p class="text-xs">@2025 CopyRights Block</p>
     </div>
+
 </div>
